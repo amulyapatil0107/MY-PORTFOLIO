@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amulya Patil | Personal Portfolio</title>
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Personal portfolio of Amulya Patil, BTech AI/ML student at Amity University Bangalore. Showcasing Python, TypeScript projects and hackathon experiences.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Interactive Background Grid & Glow Spotlight -->
+    <div class="grid-backdrop"></div>
+    <div id="cursor-glow" class="cursor-glow"></div>
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>
+                <span id="nav-logo-name">Amulya</span>
+                <span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <div class="badge fade-in">
+                    <span class="badge-dot"></span>
+                    <span id="hero-badge-text">Available for Hackathons & Projects</span>
+                </div>
+                <h1 class="hero-title fade-in-up">
+                    Hi, I'm <span class="gradient-text" id="hero-name">Amulya Patil</span>
+                </h1>
+                <h2 class="hero-subtitle fade-in-up" id="hero-title">
+                    AI/ML Student & Developer
+                </h2>
+                <p class="hero-description fade-in-up" id="hero-bio">
+                    Loading bio...
+                </p>
+                <div class="hero-actions fade-in-up">
+                    <a href="#projects" class="btn btn-primary">
+                        View Projects <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        Let's Connect <i class="fas fa-paper-plane"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="section-header">
+                <span class="section-tagline">About Me</span>
+                <h2 class="section-title">My Journey</h2>
+                <div class="section-underline"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-text">
+                    <p id="about-detailed-bio">
+                        Loading bio details...
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <span class="stat-num">1st</span>
+                            <span class="stat-label">Year BTech AI/ML</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-num" id="stat-projects-count">10+</span>
+                            <span class="stat-label">GitHub Projects</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-num">Hackathons</span>
+                            <span class="stat-label">like GDG etc.</span>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links-row" id="about-socials">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+
+                <div class="about-cards-container">
+                    <div class="glass-card about-highlight">
+                        <div class="highlight-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <h3>Education</h3>
+                        <p class="highlight-title" id="about-college">Amity University Bangalore</p>
+                        <p class="highlight-desc">Currently pursuing Bachelor of Technology in Artificial Intelligence and Machine Learning.</p>
+                    </div>
+                    
+                    <div class="glass-card about-highlight">
+                        <div class="highlight-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Tech Focus</h3>
+                        <p class="highlight-title">AI/ML & Python Development</p>
+                        <p class="highlight-desc">Passionate about building logic-driven programs, automation algorithms, and training ML models.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="section-header">
+                <span class="section-tagline">Capabilities</span>
+                <h2 class="section-title">Skills & Technologies</h2>
+                <div class="section-underline"></div>
+            </div>
+            
+            <div class="skills-container">
+                <div class="skills-grid" id="skills-grid">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section scroll-reveal">
+            <div class="section-header">
+                <span class="section-tagline">Timeline</span>
+                <h2 class="section-title">Education & Milestones</h2>
+                <div class="section-underline"></div>
+            </div>
+            
+            <div class="timeline" id="timeline-container">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="section-header">
+                <span class="section-tagline">My Works</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-underline"></div>
+            </div>
+
+            <!-- Project Filters -->
+            <div class="project-filters" id="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="Python">Python</button>
+                <button class="filter-btn" data-filter="HTML">HTML</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid" id="projects-grid">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="section-header">
+                <span class="section-tagline">Get In Touch</span>
+                <h2 class="section-title">Connect With Me</h2>
+                <div class="section-underline"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact Info Card -->
+                <div class="glass-card contact-info-card">
+                    <h3>Contact Information</h3>
+                    <p class="contact-sub">Feel free to reach out for hackathon collaborations, project contributions, or just a chat about technology!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:amulyapatil0107@gmail.com" class="contact-value" id="contact-email">amulyapatil0107@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value" id="contact-location">Bangalore, India</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links-box">
+                        <h4>Find me on:</h4>
+                        <div class="social-icons" id="contact-socials-icons">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="glass-card contact-form-card">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="form-name">Your Name</label>
+                            <input type="text" id="form-name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">Your Email</label>
+                            <input type="email" id="form-email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Message</label>
+                            <textarea id="form-message" rows="5" placeholder="Hi Amulya, I would love to collaborate on a hackathon project..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                            Send Message <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Success Toast Notification -->
+    <div id="toast" class="toast">
+        <div class="toast-content">
+            <i class="fas fa-check-circle toast-icon"></i>
+            <div class="toast-message">
+                <span class="toast-title">Message Sent!</span>
+                <span class="toast-desc">Thank you. I'll get back to you soon.</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
